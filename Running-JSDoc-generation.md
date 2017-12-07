@@ -15,5 +15,5 @@ See: http://usejsdoc.org/about-commandline.html
 # File Watcher (PHPStorm)
 
 To auto-generate the docs for you, use the following configuration in PHPStorm File Watchers:
-![edit_watcher_and_preferences](https://user-images.githubusercontent.com/2005352/33720136-45d89628-db63-11e7-87b3-8293561aee9f.png)
+![edit_watcher_and_preferences](https://user-images.githubusercontent.com/2005352/33720228-932cbdbe-db63-11e7-9d61-ecee3d669ef8.png)
 
