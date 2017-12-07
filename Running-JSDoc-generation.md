@@ -1,7 +1,7 @@
 # Installation
 
 Install JSDoc globally using Yarn:
-````
+```
 yarn global add jsdoc
 ```
 
