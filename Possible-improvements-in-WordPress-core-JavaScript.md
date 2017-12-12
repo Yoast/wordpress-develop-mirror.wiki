@@ -4,3 +4,7 @@ This is a list of code smells that could be improved to make the code more reada
 
 * Callback hell. Solution: Refactor functions into named functions.
 * `data.match(/tag_ID=(\d+)/)[1]` should be extracted to a variable called `term_id`.
+
+## `src/wp-includes/js/heartbeat.js`
+
+* `interval` is currently both a getter and a setter. It would be better to split this into a proper getter and setter.
