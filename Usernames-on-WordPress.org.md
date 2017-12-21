@@ -20,3 +20,4 @@ Here is a list of all Yoast Devvers with their username on WordPress:
 * Anton Timmermans: atimmer
 * Sjardo Janssen: sjardo
 * Thijs Hulshof: thulshof
+* Caroline Geven: carolinegeven
