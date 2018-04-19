@@ -6,17 +6,17 @@ Adding a link to a user can be done by writing:
 Here is a list of all Yoast Devvers with their username on WordPress:
 * Alexander Botteram: xyfi
 * Andy Meerwaldt: andizer
+* Anton Timmermans: atimmer
 * Bob Linthorst: boblinthorst
 * Caroline Geven: carolinegeven
+* Danny Terwindt: terwdan
 * Diede Exterkate: diedeexterkate
-* Dieter Schalk: 
-* Irene Strikkers: ireneyoast
-* Jip Moors: jipmoors
+* Dieter Schalk: dschalk
 * Herre Groen: herregroen
+* Irene Strikkers: ireneyoast
+* Jimmy Comack: jjcomack 
+* Jip Moors: jipmoors
 * Maarten Leenders: maartenleenders
 * Manuel Augustin: manuelaugustin 
-* Jimmy Comack: jjcomack 
 * Nicolle Helgers: nicollle
-* Danny Terwindt: terwdan
-* Anton Timmermans: atimmer
 * Sjardo Janssen: sjardo
