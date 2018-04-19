@@ -17,6 +17,7 @@ Here is a list of all Yoast Devvers with their username on WordPress:
 * Irene Strikkers: ireneyoast
 * Jimmy Comack: jjcomack 
 * Jip Moors: jipmoors
+* Joost de Valk: joostdevalk
 * Maarten Leenders: maartenleenders
 * Manuel Augustin: manuelaugustin 
 * Nicolle Helgers: nicollle
