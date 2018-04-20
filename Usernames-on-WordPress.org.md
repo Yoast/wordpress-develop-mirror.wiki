@@ -9,6 +9,7 @@ Here is a list of all Yoast Devvers with their username on WordPress:
 * Anton Timmermans: atimmer
 * Bob Linthorst: boblinthorst
 * Caroline Geven: carolinegeven
+* Daniel Fängström: dfangstrom
 * Danny Terwindt: terwdan
 * Diede Exterkate: diedeexterkate
 * Dieter Schalk: dschalk
