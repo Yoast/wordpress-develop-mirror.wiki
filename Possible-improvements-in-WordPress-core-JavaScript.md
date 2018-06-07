@@ -12,3 +12,4 @@ This is a list of code smells that could be improved to make the code more reada
 ## `src/js/_enqueues/lib/admin-bar.js`
 
 * Keycodes are magic numbers and should be abstracted to `ENTER` variables. (Maybe find those in all of WordPress so keycodes become easier in general.)
+* Variable names (`while ( t && t != aB && t != d ) {`).
