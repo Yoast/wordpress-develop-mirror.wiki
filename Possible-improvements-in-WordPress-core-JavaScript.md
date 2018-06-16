@@ -13,3 +13,7 @@ This is a list of code smells that could be improved to make the code more reada
 
 * Keycodes are magic numbers and should be abstracted to `ENTER` variables. (Maybe find those in all of WordPress so keycodes become easier in general.)
 * Variable names (`while ( t && t != aB && t != d ) {`).
+
+## `src/js/_enqueues/wp/emoji.js`
+
+* Node types are magic numbers and should be abstracted to a `NODE_TYPE_TEXT_NODE` variable.
