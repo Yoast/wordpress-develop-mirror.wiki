@@ -24,3 +24,4 @@ Here is a list of all Yoast Devvers with their username on WordPress:
 * Nicolle Helgers: nicollle
 * Sjardo Janssen: sjardo
 * Lisanne Kluitmans: LisanneKluitmans
+* Luc Kickken: luckickken
