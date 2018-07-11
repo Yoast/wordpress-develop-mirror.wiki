@@ -28,3 +28,5 @@ Here is a list of all Yoast Devvers with their username on WordPress:
 * Luc Kickken: luckickken
 * Jono Alderson: jonoaldersonwp
 * Remkus de Vries: defries
+* Tim Hengeveld: hedgefield
+* Kai van Grunsven: uxkai
