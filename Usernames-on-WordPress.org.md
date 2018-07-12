@@ -14,6 +14,7 @@ Here is a list of all Yoast Devvers with their username on WordPress:
 * Danny Terwindt: terwdan
 * Diede Exterkate: diedeexterkate
 * Dieter Schalk: dschalk
+* Hans-Christiaan Braun: hansjovisyoast
 * Herre Groen: herregroen
 * Igor Schoester: igorsch
 * Irene Strikkers: ireneyoast
